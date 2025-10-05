@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature's Harvest - Organic Farm Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.svg" alt="Nature's Harvest Logo" class="logo">
+            <h1>Nature's Harvest</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="#cart"><i class="fas fa-shopping-basket"></i> <span id="cart-count">0</span></a>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Fresh From Our Farm To Your Table</h2>
+            <p>100% Organic, Locally Grown Products</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <i class="fas fa-leaf"></i>
+            <h3>100% Organic</h3>
+            <p>All products grown without harmful chemicals</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-truck"></i>
+            <h3>Farm Fresh Delivery</h3>
+            <p>Direct delivery from our farms</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h3>Sustainably Produced</h3>
+            <p>Eco-friendly farming practices</p>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Products</h2>
+        <div class="product-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+            <button class="filter-btn" data-filter="fruits">Fruits</button>
+            <button class="filter-btn" data-filter="dairy">Dairy</button>
+            <button class="filter-btn" data-filter="herbs">Herbs</button>
+        </div>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-category="vegetables">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 1">
+                    <div class="product-tags">
+                        <span class="tag">New</span>
+                        <span class="tag">Organic</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Farm Fresh Vegetables</h3>
+                    <p class="price">₹120.00</p>
+                    <p class="description">Locally grown fresh vegetables from our farm.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card" data-category="fruits">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 2">
+                    <div class="product-tags">
+                        <span class="tag">Organic</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Seasonal Fruits Basket</h3>
+                    <p class="price">₹180.00</p>
+                    <p class="description">A selection of fresh seasonal fruits.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card" data-category="dairy">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 3">
+                    <div class="product-tags">
+                        <span class="tag">Organic</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Organic Farm Milk</h3>
+                    <p class="price">₹60.00</p>
+                    <p class="description">Fresh milk from grass-fed cows.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card" data-category="herbs">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 4">
+                    <div class="product-tags">
+                        <span class="tag">New</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Aromatic Herb Bundle</h3>
+                    <p class="price">₹90.00</p>
+                    <p class="description">Fresh aromatic herbs for cooking.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-card" data-category="vegetables">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 5">
+                </div>
+                <div class="product-info">
+                    <h3>Root Vegetable Mix</h3>
+                    <p class="price">₹110.00</p>
+                    <p class="description">Selection of fresh root vegetables.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-card" data-category="fruits">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 6">
+                    <div class="product-tags">
+                        <span class="tag">Seasonal</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Exotic Fruit Sampler</h3>
+                    <p class="price">₹220.00</p>
+                    <p class="description">A mix of exotic fruits from our farm.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 7 -->
+            <div class="product-card" data-category="dairy">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 7">
+                </div>
+                <div class="product-info">
+                    <h3>Artisanal Cheese</h3>
+                    <p class="price">₹160.00</p>
+                    <p class="description">Handcrafted cheese from our dairy.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 8 -->
+            <div class="product-card" data-category="herbs">
+                <div class="product-img">
+                    <img src="images/product-placeholder.svg" alt="Product 8">
+                </div>
+                <div class="product-info">
+                    <h3>Medicinal Herb Mix</h3>
+                    <p class="price">₹85.00</p>
+                    <p class="description">Traditional herbal remedies mix.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="testimonial-container">
+            <div class="testimonial-text">
+                <i class="fas fa-quote-left"></i>
+                <p>"The produce from Nature's Harvest has transformed our family's meals. Everything is so fresh and flavorful, just like how nature intended!"</p>
+                <h4>- Priya Sharma</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/farm-placeholder.svg" alt="Our Farm">
+        </div>
+        <div class="about-text">
+            <h2>About Our Farm</h2>
+            <p>Nature's Harvest is a family-owned organic farm dedicated to growing the healthiest, most nutritious produce possible. For over 20 years, we've been cultivating our land using sustainable practices that preserve the soil and environment.</p>
+            <p>We believe in returning to our roots and providing food the way nature intended - without harmful pesticides or genetic modification. Our commitment to organic farming isn't just a business choice, it's our way of life.</p>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <section class="order-process">
+        <h2>How It Works</h2>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-mouse-pointer"></i>
+                </div>
+                <h3>Select Your Products</h3>
+                <p>Browse our selection and add items to your cart</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h3>Place Your Order</h3>
+                <p>Review your cart and proceed to checkout</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Confirm by Phone</h3>
+                <p>We'll call you to confirm order details</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Farm Fresh Delivery</h3>
+                <p>Receive your products at your doorstep</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Fertile Land Road, Green Valley</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 8263910436</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>hello@naturesharvest.com</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <form class="contact-form">
+                <h3>Send Us a Message</h3>
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Your Phone" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Nature's Harvest</h3>
+                <p>Bringing the goodness of organic farming to your table, one harvest at a time.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Order Now</h3>
+                <p>Call us to place your order:</p>
+                <a href="tel:+918263910436" class="phone-number">+91 8263910436</a>
+                <button class="btn order-btn">Place Order</button>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 Nature's Harvest. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically added here -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="total-amount">₹0.00</span></p>
+        </div>
+        <div class="cart-actions">
+            <button class="btn checkout-btn">Checkout</button>
+            <p class="cart-note">* Call us at <a href="tel:+918263910436">+91 8263910436</a> to confirm your order</p>
+        </div>
+    </div>
+    <div class="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
