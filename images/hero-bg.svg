@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <!-- Sky background -->
+  <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#87ceeb" />
+    <stop offset="100%" stop-color="#e6f7ff" />
+  </linearGradient>
+  <rect width="1200" height="600" fill="url(#sky)" />
+  
+  <!-- Sun -->
+  <circle cx="1000" cy="100" r="60" fill="#ffdd00" />
+  <circle cx="1000" cy="100" r="70" fill="#ffdd00" opacity="0.3" />
+  <circle cx="1000" cy="100" r="80" fill="#ffdd00" opacity="0.2" />
+  
+  <!-- Mountains -->
+  <path d="M0 300 L200 150 L400 250 L600 100 L800 200 L1000 150 L1200 250 L1200 600 L0 600 Z" fill="#5c8d3e" opacity="0.7" />
+  <path d="M0 350 L300 200 L500 300 L700 180 L900 280 L1200 220 L1200 600 L0 600 Z" fill="#3f6d2c" opacity="0.8" />
+  
+  <!-- Fields -->
+  <path d="M0 400 L1200 400 L1200 600 L0 600 Z" fill="#8baa6f" />
+  
+  <!-- Field patterns -->
+  <path d="M0 450 L1200 450 L1200 453 L0 453 Z" fill="#5c8d3e" opacity="0.5" />
+  <path d="M0 500 L1200 500 L1200 503 L0 503 Z" fill="#5c8d3e" opacity="0.5" />
+  <path d="M0 550 L1200 550 L1200 553 L0 553 Z" fill="#5c8d3e" opacity="0.5" />
+  
+  <!-- Farm house -->
+  <rect x="200" y="320" width="150" height="80" fill="#e29a42" />
+  <polygon points="200,320 350,320 275,270" fill="#8b4513" />
+  <rect x="250" y="350" width="40" height="50" fill="#f5f3ea" />
+  <rect x="315" y="335" width="20" height="20" fill="#f5f3ea" />
+  
+  <!-- Trees -->
+  <circle cx="100" cy="350" r="30" fill="#3f6d2c" />
+  <rect x="95" y="380" width="10" height="20" fill="#8b4513" />
+  
+  <circle cx="450" cy="370" r="25" fill="#3f6d2c" />
+  <rect x="445" y="395" width="10" height="15" fill="#8b4513" />
+  
+  <circle cx="700" cy="350" r="35" fill="#3f6d2c" />
+  <rect x="695" y="385" width="10" height="25" fill="#8b4513" />
+  
+  <circle cx="900" cy="360" r="30" fill="#3f6d2c" />
+  <rect x="895" y="390" width="10" height="20" fill="#8b4513" />
+  
+  <circle cx="1100" cy="340" r="40" fill="#3f6d2c" />
+  <rect x="1095" y="380" width="10" height="30" fill="#8b4513" />
+  
+  <!-- Clouds -->
+  <circle cx="300" cy="100" r="30" fill="white" opacity="0.8" />
+  <circle cx="330" cy="90" r="35" fill="white" opacity="0.8" />
+  <circle cx="360" cy="100" r="25" fill="white" opacity="0.8" />
+  
+  <circle cx="700" cy="150" r="25" fill="white" opacity="0.7" />
+  <circle cx="730" cy="140" r="30" fill="white" opacity="0.7" />
+  <circle cx="760" cy="150" r="20" fill="white" opacity="0.7" />
+  
+  <!-- Birds -->
+  <path d="M500 120 C510 110, 520 120, 530 110 C540 120, 550 110, 560 120" fill="none" stroke="#333" stroke-width="2" />
+  <path d="M800 80 C810 70, 820 80, 830 70 C840 80, 850 70, 860 80" fill="none" stroke="#333" stroke-width="2" />
+</svg> 
